@@ -1,4 +1,4 @@
-PXN-0082
+PXN-0082 Arcade Buttons
 
 dev.read returns a 20 byte array
 
